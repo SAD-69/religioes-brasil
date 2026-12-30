@@ -1,0 +1,19 @@
+{
+  "malha": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/43?formato=application/vnd.geo%2Bjson&qualidade=maxima&intrarregiao=municipio&periodo=2022",
+  "brasil": "https://servicodados.ibge.gov.br/api/v3/malhas/paises/BR?formato=application/vnd.geo%2Bjson&qualidade=minima&intrarregiao=UF&periodo=2022",
+  "base22_uf": "https://servicodados.ibge.gov.br/api/v3/agregados/9537/periodos/2022/variaveis/140?localidades=N3[43]&classificacao=133[all]|2[6794]|58[95253]",
+  "base22_mun": "https://servicodados.ibge.gov.br/api/v3/agregados/9537/periodos/2022/variaveis/140?localidades=N6[N3[43]]&classificacao=133[all]|2[6794]|58[95253]",
+  "base91_uf": "https://servicodados.ibge.gov.br/api/v3/agregados/139/periodos/1991/variaveis/93?localidades=N3[43]&classificacao=58[0,1140,1141]|133[all]|2[0]|1[0]",
+  "base00_uf": "https://servicodados.ibge.gov.br/api/v3/agregados/2107/periodos/2000/variaveis/140?localidades=N3[43]&classificacao=133[all]",
+  "base00_mun": "https://servicodados.ibge.gov.br/api/v3/agregados/2107/periodos/2000/variaveis/140?localidades=N6[N3[43]]&classificacao=133[all]",
+  "base10_uf": "https://servicodados.ibge.gov.br/api/v3/agregados/2107/periodos/2010/variaveis/140?localidades=N3[43]&classificacao=133[all]",
+  "base10_mun": "https://servicodados.ibge.gov.br/api/v3/agregados/2107/periodos/2010/variaveis/140?localidades=N6[N3[43]]&classificacao=133[all]",
+  "det10_uf": "https://servicodados.ibge.gov.br/api/v3/agregados/2103/periodos/2010/variaveis/93?localidades=N3[43]&classificacao=1[0]|2[0]|58[0,1140,1141]|133[100403,99741,100407,100409,100411,99745,2803,100430,2824,100423]",
+  "det10_mun": "https://servicodados.ibge.gov.br/api/v3/agregados/2103/periodos/2010/variaveis/93?localidades=N6[N3[43]]&classificacao=1[0]|2[0]|58[0,1140,1141]|133[100403,99741,100407,100409,100411,99745,2803,100430,2824,100423]",
+  "ocean": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_ocean.zip",
+  "lakes": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip",
+  "91.zip": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_1991/Microdados/Microdados_Censo_Demografico_1991_Amostra.zip",
+  "RS.zip": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2000/Microdados/RS.zip",
+  "nota": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102314.pdf",
+  "documentacao_2000": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2000/Microdados/1_Documentacao_20170908.zip"
+}

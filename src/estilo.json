@@ -1,0 +1,193 @@
+{
+  "N": {
+    "pop10": "Total de 10 anos ou mais",
+    "cat": "Católica Apostólica Romana",
+    "eva": "Evangélicas",
+    "esp": "Espírita",
+    "umb": "Umbanda e Candomblé",
+    "ind": "Tradições indígenas",
+    "out": "Outras religiosidades",
+    "sem": "Sem religião",
+    "ns": "Não sabe",
+    "sd": "Sem declaração",
+    "nod": "Não sabe ou sem declaração",
+    "rest": "Demais religiosidades",
+    "missao": "Tradicionais / de missão",
+    "pent": "De origem pentecostal",
+    "evout": "Outras ou não determinadas",
+    "lut": "Luteranas",
+    "bat": "Batistas",
+    "adv": "Adventistas",
+    "ass": "Assembleia de Deus",
+    "quad": "Evangelho Quadrangular",
+    "univ": "Universal do Reino de Deus",
+    "ort": "Católica Ortodoxa",
+    "br": "Católica Apostólica Brasileira",
+    "tj": "Testemunhas de Jeová",
+    "sud": "Santos dos Últimos Dias"
+  },
+  "C": {
+    "cat": "#20668b",
+    "eva": "#e57c27",
+    "sem": "#7753a0",
+    "esp": "#17796f",
+    "umb": "#a63364",
+    "ind": "#58792f",
+    "out": "#915a14",
+    "nod": "#768490",
+    "rest": "#c2983a"
+  },
+  "P": {
+    "cat": [
+      "#e4f0f5",
+      "#bcdde9",
+      "#80bed4",
+      "#4696b6",
+      "#206889",
+      "#113b5b"
+    ],
+    "eva": [
+      "#fff0d7",
+      "#fcd092",
+      "#f5a359",
+      "#e97830",
+      "#c14a14",
+      "#802b10"
+    ],
+    "sem": [
+      "#f3edf9",
+      "#d6c6eb",
+      "#b39ad9",
+      "#8867bc",
+      "#684198",
+      "#43236d"
+    ],
+    "esp": [
+      "#e8f5f0",
+      "#b7e2d8",
+      "#79cabb",
+      "#3aa699",
+      "#17796f",
+      "#064e48"
+    ],
+    "umb": [
+      "#fae8ed",
+      "#f7c3d1",
+      "#ed90ae",
+      "#d55e86",
+      "#a63364",
+      "#681543"
+    ],
+    "ind": [
+      "#f4f4ed",
+      "#d9e6ae",
+      "#b2cc75",
+      "#85a34d",
+      "#58792f",
+      "#314a1d"
+    ],
+    "out": [
+      "#fff5cc",
+      "#f5dc81",
+      "#e8ba47",
+      "#c58b22",
+      "#915a14",
+      "#62370d"
+    ],
+    "nod": [
+      "#f3f4f4",
+      "#dce0e2",
+      "#b9c2c7",
+      "#8798a1",
+      "#5b6c76",
+      "#364650"
+    ]
+  },
+  "M": {
+    "C0": "#cfe7ef",
+    "C1": "#84bdd2",
+    "C2": "#3484a7",
+    "C3": "#114469",
+    "E0": "#ffe1a6",
+    "E1": "#f6a04c",
+    "E2": "#d55b14",
+    "E3": "#8b2d0a",
+    "S0": "#822f8f"
+  },
+  "K": [
+    "cat",
+    "eva",
+    "esp",
+    "umb",
+    "sem",
+    "out",
+    "ind",
+    "nod"
+  ],
+  "L": {
+    "cat": [
+      "< 40",
+      "40 a < 50",
+      "50 a < 65",
+      "65 a < 80",
+      "80 a < 90",
+      "≥ 90"
+    ],
+    "eva": [
+      "< 10",
+      "10 a < 20",
+      "20 a < 30",
+      "30 a < 40",
+      "40 a < 50",
+      "≥ 50"
+    ],
+    "esp": [
+      "0",
+      "> 0 a < 0,5",
+      "0,5 a < 1",
+      "1 a < 2",
+      "2 a < 5",
+      "≥ 5"
+    ],
+    "umb": [
+      "0",
+      "> 0 a < 0,5",
+      "0,5 a < 1",
+      "1 a < 2",
+      "2 a < 5",
+      "≥ 5"
+    ],
+    "sem": [
+      "< 1",
+      "1 a < 2",
+      "2 a < 5",
+      "5 a < 10",
+      "10 a < 20",
+      "≥ 20"
+    ],
+    "out": [
+      "0",
+      "> 0 a < 0,5",
+      "0,5 a < 1",
+      "1 a < 2",
+      "2 a < 5",
+      "≥ 5"
+    ],
+    "ind": [
+      "0",
+      "> 0 a < 0,1",
+      "0,1 a < 0,25",
+      "0,25 a < 0,5",
+      "0,5 a < 1",
+      "≥ 1"
+    ],
+    "nod": [
+      "0",
+      "> 0 a < 0,05",
+      "0,05 a < 0,1",
+      "0,1 a < 0,2",
+      "0,2 a < 0,4",
+      "≥ 0,4"
+    ]
+  }
+}

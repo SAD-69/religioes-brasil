@@ -1,0 +1,85 @@
+﻿ano;id;grupo;nivel;pessoas;pc_pop10;pc_entre_evangelicos
+1991;pop10;Total de 10 anos ou mais;Série principal;7297530;100,0000000;
+1991;cat;Católica Apostólica Romana;Série principal;5920225;81,1264222;
+1991;eva;Evangélicas;Série principal;865226;11,8564227;
+1991;sem;Sem religião;Série principal;209272;2,8677100;
+1991;umb;Umbanda e Candomblé;Série principal;92677;1,2699776;
+1991;esp;Espírita;Série principal;117510;1,6102709;
+1991;rest;Demais religiosidades;Série principal;77342;1,0598381;
+1991;nod;Não sabe ou sem declaração;Série principal;15278;0,2093585;
+1991;missao;Tradicionais / de missão;Detalhe;548019;7,5096505;63,3382492
+1991;pent;De origem pentecostal;Detalhe;246658;3,3800204;28,5079274
+1991;evout;Outras ou não determinadas;Detalhe;70549;0,9667518;8,1538234
+1991;lut;Luteranas;Detalhe;422152;5,7848615;
+1991;bat;Batistas;Detalhe;24249;0,3322905;
+1991;adv;Adventistas;Detalhe;36549;0,5008407;
+1991;ass;Assembleia de Deus;Detalhe;113870;1,5603910;
+1991;quad;Evangelho Quadrangular;Detalhe;28154;0,3858018;
+1991;univ;Universal do Reino de Deus;Detalhe;3706;0,0507843;
+1991;ort;Católica Ortodoxa;Detalhe;1781;0,0244055;
+1991;br;Católica Apostólica Brasileira;Detalhe;18405;0,2522086;
+1991;tj;Testemunhas de Jeová;Detalhe;30963;0,4242942;
+1991;sud;Santos dos Últimos Dias;Detalhe;8816;0,1208080;
+2000;pop10;Total de 10 anos ou mais;Série principal;8445139;100,0000000;
+2000;cat;Católica Apostólica Romana;Série principal;6476672;76,6911237;
+2000;eva;Evangélicas;Série principal;1198116;14,1870489;
+2000;sem;Sem religião;Série principal;371821;4,4027813;
+2000;umb;Umbanda e Candomblé;Série principal;103253;1,2226323;
+2000;esp;Espírita;Série principal;167462;1,9829395;
+2000;rest;Demais religiosidades;Série principal;120080;1,4218831;
+2000;nod;Não sabe ou sem declaração;Série principal;7735;0,0915912;
+2000;missao;Tradicionais / de missão;Detalhe;595997;7,0572787;49,7445156
+2000;pent;De origem pentecostal;Detalhe;543376;6,4341866;45,3525368
+2000;evout;Outras ou não determinadas;Detalhe;58743;0,6955836;4,9029476
+2000;lut;Luteranas;Detalhe;458541;5,4296442;
+2000;bat;Batistas;Detalhe;48896;0,5789840;
+2000;adv;Adventistas;Detalhe;49271;0,5834244;
+2000;ass;Assembleia de Deus;Detalhe;261160;3,0924299;
+2000;quad;Evangelho Quadrangular;Detalhe;85549;1,0129969;
+2000;univ;Universal do Reino de Deus;Detalhe;82446;0,9762539;
+2000;ort;Católica Ortodoxa;Detalhe;2061;0,0244046;
+2000;br;Católica Apostólica Brasileira;Detalhe;25707;0,3044000;
+2000;tj;Testemunhas de Jeová;Detalhe;39641;0,4693943;
+2000;sud;Santos dos Últimos Dias;Detalhe;18785;0,2224357;
+2010;pop10;Total de 10 anos ou mais;Série principal;9327696;100,0000000;
+2010;cat;Católica Apostólica Romana;Série principal;6463905;69,2979810;
+2010;eva;Evangélicas;Série principal;1678155;17,9910988;
+2010;sem;Sem religião;Série principal;526693;5,6465498;
+2010;umb;Umbanda e Candomblé;Série principal;136178;1,4599318;
+2010;esp;Espírita;Série principal;312679;3,3521568;
+2010;rest;Demais religiosidades;Série principal;205381;2,2018406;
+2010;nod;Não sabe ou sem declaração;Série principal;4705;0,0504412;
+2010;missao;Tradicionais / de missão;Detalhe;544321;5,8355354;32,4356809
+2010;pent;De origem pentecostal;Detalhe;755875;8,1035553;45,0420253
+2010;evout;Outras ou não determinadas;Detalhe;377959;4,0520081;22,5222938
+2010;lut;Luteranas;Detalhe;404558;4,3371697;
+2010;bat;Batistas;Detalhe;48318;0,5180057;
+2010;adv;Adventistas;Detalhe;61044;0,6544381;
+2010;ass;Assembleia de Deus;Detalhe;342626;3,6732115;
+2010;quad;Evangelho Quadrangular;Detalhe;111307;1,1932958;
+2010;univ;Universal do Reino de Deus;Detalhe;55160;0,5913572;
+2010;ort;Católica Ortodoxa;Detalhe;7104;0,0761603;
+2010;br;Católica Apostólica Brasileira;Detalhe;34852;0,3736400;
+2010;tj;Testemunhas de Jeová;Detalhe;50177;0,5379356;
+2010;sud;Santos dos Últimos Dias;Detalhe;22030;0,2361784;
+2022;pop10;Total de 10 anos ou mais;Série principal;9606782;100,0000000;
+2022;cat;Católica Apostólica Romana;Série principal;5824141;60,6253062;
+2022;eva;Evangélicas;Série principal;2051481;21,3545077;
+2022;sem;Sem religião;Série principal;847293;8,8197380;
+2022;umb;Umbanda e Candomblé;Série principal;306493;3,1903815;
+2022;esp;Espírita;Série principal;274787;2,8603439;
+2022;rest;Demais religiosidades;Série principal;295444;3,0753690;
+2022;nod;Não sabe ou sem declaração;Série principal;7143;0,0743537;
+2022;missao;Tradicionais / de missão;Detalhe;;;
+2022;pent;De origem pentecostal;Detalhe;;;
+2022;evout;Outras ou não determinadas;Detalhe;;;
+2022;lut;Luteranas;Detalhe;;;
+2022;bat;Batistas;Detalhe;;;
+2022;adv;Adventistas;Detalhe;;;
+2022;ass;Assembleia de Deus;Detalhe;;;
+2022;quad;Evangelho Quadrangular;Detalhe;;;
+2022;univ;Universal do Reino de Deus;Detalhe;;;
+2022;ort;Católica Ortodoxa;Detalhe;;;
+2022;br;Católica Apostólica Brasileira;Detalhe;;;
+2022;tj;Testemunhas de Jeová;Detalhe;;;
+2022;sud;Santos dos Últimos Dias;Detalhe;;;
