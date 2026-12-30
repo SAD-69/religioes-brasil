@@ -4,7 +4,9 @@ Estudo independente com dados do IBGE. O mapa usa os 497 municípios de 2022. Os
 
 ## Análise espacial exploratória
 
-A [especificação da ESDA do RS](specs/001-esda-rs.md) descreve como investigar agrupamentos e contrastes entre municípios, além da associação espacial entre Umbanda e Candomblé e Espírita. Inclui um diagnóstico executável para 2022. O [guia dos agentes](AGENTS.md#ciência-de-dados-orientada-por-especificações) distribui as etapas entre os especialistas e indica as skills do projeto.
+A [ESDA do RS](specs/001-esda-rs.md) mostra os agrupamentos e contrastes locais de sete grupos em 2022 e a associação entre Umbanda e Candomblé e a população espírita. O [guia dos agentes](AGENTS.md#ciência-de-dados-orientada-por-especificações) distribui as etapas entre os especialistas e indica as skills do projeto.
+
+Após gerar a base local, execute `python src/esda_rs.py` no mesmo ambiente. Abra `saidas/esda/Atlas_LISA_RS_2022.pdf` para consultar os sete mapas e os três diagramas. As tabelas na mesma pasta incluem os p ajustados por grupo e um controle adicional de sensibilidade para Umbanda e Candomblé.
 
 ## Reprodução no Windows ou WSL
 
