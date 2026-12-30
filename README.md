@@ -2,6 +2,10 @@
 
 Estudo independente com dados do IBGE. O mapa usa os 497 municípios de 2022. Os gráficos acompanham o município selecionado ou o total estadual nos Censos de 1991, 2000, 2010 e 2022.
 
+## Análise espacial exploratória
+
+A [especificação da ESDA do RS](specs/001-esda-rs.md) descreve como investigar agrupamentos e contrastes entre municípios, além da associação espacial entre Umbanda e Candomblé e Espírita. Inclui um diagnóstico executável para 2022. O [guia dos agentes](AGENTS.md#ciência-de-dados-orientada-por-especificações) distribui as etapas entre os especialistas e indica as skills do projeto.
+
 ## Reprodução no Windows ou WSL
 
 Use Python 3.12 de 64 bits e execute os comandos na raiz do projeto. As versões em requirements.txt correspondem ao ambiente de validação. A instalação inicial das dependências pode precisar de internet.

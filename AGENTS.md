@@ -2,6 +2,23 @@
 
 Estudo independente de distribuição religiosa nos Censos de 1991, 2000, 2010 e 2022. Use o README para operação do painel e detalhes das fontes. Preserve a extração de 29/12/2026, as definições estatísticas e a identidade visual ao trabalhar na reprodução.
 
+## Ciência de dados orientada por especificações
+
+Para estudos de distribuição espacial, o agente principal coordena as tarefas a partir de uma especificação em `specs/`. Comece pela [ESDA 001 do RS](specs/001-esda-rs.md). Ao abrir outro estudo, defina pergunta, unidade, fontes, hipóteses, desenho, entregas e critérios de aceite antes de interpretar resultados. Registre mudanças de método, motivação e impacto na especificação.
+
+| Subagente em `.codex/agents/` | Quando delegar | Skill do projeto |
+| --- | --- | --- |
+| `dados_censitarios` | Auditar base e preparar junções | `$dados-censitarios` |
+| `analista_esda` | Construir vizinhanças, calcular Moran e mapear LISA | `$esda-municipal` |
+| `geografia_cultural` | Confrontar padrões com fontes regionais e casos discordantes | `$geografia-cultural` |
+| `economia_espacial` | Avaliar mecanismos, controles e modelos espaciais | `$economia-espacial` |
+| `ml_espacial` | Desenvolver tipologias ou avaliar predição fora da amostra | `$ml-tabular-espacial` |
+| `revisor_ds` | Reproduzir cálculos e verificar os critérios de aceite | Skills pertinentes à etapa |
+
+Em uma execução completa do estudo, delegue a cada especialista sua etapa. Informe o ID da hipótese, insumos, escopo de escrita e evidência esperada. Aguarde a validação da base antes dos testes. Após os cálculos, geografia e economia podem trabalhar em paralelo sobre as mesmas tabelas em leitura. Acione ML quando houver uma pergunta de modelagem. Para tarefas pontuais, use diretamente a skill pertinente em `.agents/skills/`.
+
+Cada especialista devolve achados, arquivos ou comandos, limitações e pendências. O agente principal resolve divergências com verificações reproduzíveis, solicita revisão independente ao `revisor_ds` e registra o estado de cada entrega. Guarde saídas analíticas em `saidas/esda/`. Preserve as regras de reprodução abaixo.
+
 ## Reprodução e testes
 
 Use Python 3.12 de 64 bits, as versões fixadas em `requirements.txt` e execute os comandos na raiz. No PowerShell:
